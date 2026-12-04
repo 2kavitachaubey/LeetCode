@@ -11,6 +11,7 @@
 | [0035-search-insert-position](https://github.com/2kavitachaubey/LeetCode/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/2kavitachaubey/LeetCode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/2kavitachaubey/LeetCode/tree/master/0088-merge-sorted-array) |
+| [0136-single-number](https://github.com/2kavitachaubey/LeetCode/tree/master/0136-single-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -100,5 +101,6 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/2kavitachaubey/LeetCode/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/2kavitachaubey/LeetCode/tree/master/0190-reverse-bits) |
 <!---LeetCode Topics End-->
