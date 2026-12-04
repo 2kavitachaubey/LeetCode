@@ -16,6 +16,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/2kavitachaubey/LeetCode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/2kavitachaubey/LeetCode/tree/master/0013-roman-to-integer) |
+| [0160-intersection-of-two-linked-lists](https://github.com/2kavitachaubey/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 ## Math
 |  |
 | ------- |
@@ -41,6 +42,7 @@
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/2kavitachaubey/LeetCode/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/2kavitachaubey/LeetCode/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/2kavitachaubey/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 ## Recursion
 |  |
 | ------- |
@@ -60,6 +62,7 @@
 | [0027-remove-element](https://github.com/2kavitachaubey/LeetCode/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/2kavitachaubey/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/2kavitachaubey/LeetCode/tree/master/0088-merge-sorted-array) |
+| [0160-intersection-of-two-linked-lists](https://github.com/2kavitachaubey/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [3884-first-matching-character-from-both-ends](https://github.com/2kavitachaubey/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## String Matching
 |  |
