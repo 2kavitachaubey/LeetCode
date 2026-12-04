@@ -93,4 +93,12 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/2kavitachaubey/LeetCode/tree/master/0088-merge-sorted-array) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0190-reverse-bits](https://github.com/2kavitachaubey/LeetCode/tree/master/0190-reverse-bits) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0190-reverse-bits](https://github.com/2kavitachaubey/LeetCode/tree/master/0190-reverse-bits) |
 <!---LeetCode Topics End-->
