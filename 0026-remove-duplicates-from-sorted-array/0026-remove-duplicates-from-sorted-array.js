@@ -7,12 +7,12 @@ var removeDuplicates = function(nums) {
         return 0;
     }
 
-    let k = 0
-    for(let i = 0; i<nums.length; i++){
-        if(nums[i]!==nums[i+1]){
-            nums[k] = nums[i];
-            k++;
+    let slow = 0;
+    for(let fast = 0; fast<nums.length; fast++){
+        if(nums[fast]!==nums[slow]){
+            slow++;
+            nums[slow] = nums[fast];
         }
     }
-    return k;
+    return slow+1;
 };
