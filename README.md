@@ -12,6 +12,7 @@
 | [0066-plus-one](https://github.com/2kavitachaubey/LeetCode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/2kavitachaubey/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/2kavitachaubey/LeetCode/tree/master/0136-single-number) |
+| [0283-move-zeroes](https://github.com/2kavitachaubey/LeetCode/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
 | ------- |
@@ -66,6 +67,7 @@
 | [0088-merge-sorted-array](https://github.com/2kavitachaubey/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/2kavitachaubey/LeetCode/tree/master/0125-valid-palindrome) |
 | [0160-intersection-of-two-linked-lists](https://github.com/2kavitachaubey/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0283-move-zeroes](https://github.com/2kavitachaubey/LeetCode/tree/master/0283-move-zeroes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/2kavitachaubey/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## String Matching
 |  |
