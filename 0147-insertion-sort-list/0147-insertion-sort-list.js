@@ -10,6 +10,7 @@
  * @return {ListNode}
  */
 var insertionSortList = function(head) {
+    if(head == null || (head.next == null)){return head;}
     const dummy = new ListNode(0);
     let current = head;
     while(current!==null){
