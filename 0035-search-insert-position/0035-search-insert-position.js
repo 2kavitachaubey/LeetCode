@@ -4,17 +4,17 @@
  * @return {number}
  */
 var searchInsert = function(nums, target) {
-    if(nums.length===0){
-        return 0;
-    }
-    let idx = 0;
-    for(let i = 0; i<nums.length; i++){
-        if(nums[i]===target){
-            return i;
+    let left = 0;
+    let right = nums.length-1;
+    while(left<=right){
+        let mid = Math.floor((left + right) / 2);
+        if(nums[mid]===target){
+            return mid;
+        }else if(nums[mid]<target){
+            left = mid+1;
+        }else{
+            right = mid-1;
         }
-        if(nums[i]<target){
-            idx=i+1;
-        }
     }
-    return idx;
+    return left;
 };
