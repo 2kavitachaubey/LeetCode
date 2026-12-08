@@ -16,6 +16,7 @@
 | [0136-single-number](https://github.com/2kavitachaubey/LeetCode/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/2kavitachaubey/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/2kavitachaubey/LeetCode/tree/master/0283-move-zeroes) |
+| [0704-binary-search](https://github.com/2kavitachaubey/LeetCode/tree/master/0704-binary-search) |
 | [0977-squares-of-a-sorted-array](https://github.com/2kavitachaubey/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
@@ -99,6 +100,7 @@
 | [0035-search-insert-position](https://github.com/2kavitachaubey/LeetCode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/2kavitachaubey/LeetCode/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/2kavitachaubey/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0704-binary-search](https://github.com/2kavitachaubey/LeetCode/tree/master/0704-binary-search) |
 ## Newton's Method
 |  |
 | ------- |
