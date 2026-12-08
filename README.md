@@ -16,6 +16,7 @@
 | [0136-single-number](https://github.com/2kavitachaubey/LeetCode/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/2kavitachaubey/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/2kavitachaubey/LeetCode/tree/master/0283-move-zeroes) |
+| [0643-maximum-average-subarray-i](https://github.com/2kavitachaubey/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/2kavitachaubey/LeetCode/tree/master/0704-binary-search) |
 | [0977-squares-of-a-sorted-array](https://github.com/2kavitachaubey/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
@@ -126,4 +127,8 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/2kavitachaubey/LeetCode/tree/master/0011-container-with-most-water) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/2kavitachaubey/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
