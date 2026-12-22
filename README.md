@@ -14,6 +14,7 @@
 | [0049-group-anagrams](https://github.com/2kavitachaubey/LeetCode/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/2kavitachaubey/LeetCode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/2kavitachaubey/LeetCode/tree/master/0088-merge-sorted-array) |
+| [0128-longest-consecutive-sequence](https://github.com/2kavitachaubey/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/2kavitachaubey/LeetCode/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/2kavitachaubey/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/2kavitachaubey/LeetCode/tree/master/0217-contains-duplicate) |
@@ -29,6 +30,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/2kavitachaubey/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/2kavitachaubey/LeetCode/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/2kavitachaubey/LeetCode/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/2kavitachaubey/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0160-intersection-of-two-linked-lists](https://github.com/2kavitachaubey/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0205-isomorphic-strings](https://github.com/2kavitachaubey/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/2kavitachaubey/LeetCode/tree/master/0217-contains-duplicate) |
@@ -155,4 +157,8 @@
 |  |
 | ------- |
 | [0181-employees-earning-more-than-their-managers](https://github.com/2kavitachaubey/LeetCode/tree/master/0181-employees-earning-more-than-their-managers) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/2kavitachaubey/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
